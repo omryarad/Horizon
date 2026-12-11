@@ -1,0 +1,21 @@
+name: Device report
+description: Tell us how Horizon works on your streamer
+labels: [device]
+body:
+  - type: input
+    id: device
+    attributes: { label: Streamer model and Android version }
+    validations: { required: true }
+  - type: checkboxes
+    id: works
+    attributes:
+      label: What works
+      options:
+        - label: Home screen and navigation
+        - label: Horizon as Home (HOME button)
+        - label: Remote buttons (accessibility)
+        - label: Wallpapers and screensaver
+        - label: Updates and transfer
+  - type: textarea
+    id: notes
+    attributes: { label: Notes, description: "What did not work? Do not include IP addresses or serial numbers." }

@@ -1,0 +1,16 @@
+name: Bug report
+description: Something in Horizon does not work as expected
+labels: [bug]
+body:
+  - type: input
+    id: version
+    attributes: { label: Horizon version, description: "Settings › Updates and transfer", placeholder: "1.3.0" }
+    validations: { required: true }
+  - type: input
+    id: device
+    attributes: { label: Streamer model and Android version, placeholder: "GoTV GO710FR, Android 14" }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What happened, description: "Steps, what you expected, what you saw. Please do not include IP addresses, serial numbers or account names." }
+    validations: { required: true }

@@ -1,0 +1,23 @@
+:root { --bg:#0b0e14; --panel:#161a22; --text:#f2f3f5; --muted:#a9b0bd; --accent:#7cc4ff; --line:#262b36; }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.6 "Heebo", system-ui, -apple-system, "Segoe UI", sans-serif }
+a { color:var(--accent) }
+header, main, footer { max-width:960px; margin:0 auto; padding:0 24px }
+header { padding-top:72px; text-align:center }
+h1 { font-size:56px; margin:0; letter-spacing:-1px }
+.tag { color:var(--muted); font-size:20px; margin:8px 0 32px }
+.btn { display:inline-block; background:var(--text); color:#111318; text-decoration:none; font-weight:600; padding:14px 28px; border-radius:14px }
+.small { color:var(--muted); font-size:14px; margin-top:10px }
+nav { margin:28px 0 0; font-size:15px } nav a { margin:0 10px; color:var(--muted) }
+section { margin:64px 0 }
+h2 { font-size:28px; margin:0 0 16px }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:16px }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:18px; padding:20px }
+.card h3 { margin:0 0 6px; font-size:18px }
+.card p { margin:0; color:var(--muted); font-size:15px }
+.shots { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px }
+.shots img, .video { width:100%; border-radius:16px; border:1px solid var(--line); background:var(--panel); aspect-ratio:16/9; object-fit:cover }
+ol li { margin:6px 0 }
+code { background:var(--panel); padding:2px 6px; border-radius:6px; font-size:15px; direction:ltr; unicode-bidi:embed }
+table { width:100%; border-collapse:collapse } td, th { border-bottom:1px solid var(--line); padding:10px; text-align:start }
+footer { color:var(--muted); font-size:14px; padding:40px 24px 60px; border-top:1px solid var(--line) }
