@@ -2,7 +2,7 @@
 
 | Device | Status | Notes |
 |---|---|---|
-| **GoTV GO710FR** (Android 14) | ✅ **Tested** | All features, including GoTV remote buttons (MyStream, YouTube, Netflix, Prime Video, JioCinema…) and the GoTV remote pairing screen |
+| **GoTV GO710FR** (Android 14) | ✅ **Tested** (three streamers) | All features, including GoTV remote buttons (MyStream, YouTube, Netflix, Prime Video, JioCinema…) and the GoTV remote pairing screen |
 | Other GoTV / SDT streamers | 🟡 Expected | Same remote and vendor key handler; GoTV mappings apply automatically. Not tested |
 | Chromecast with Google TV 4K | 🟡 Expected | Generic profile: no button mappings until you learn them; the YouTube/Netflix buttons keep Google's behavior. Not tested |
 | Chromecast with Google TV HD | 🟡 Expected | As above; 1.5 GB RAM, starts with a plain wallpaper (photos can be turned on). Not tested |

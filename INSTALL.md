@@ -5,6 +5,7 @@
 - [Android 13+: "Allow restricted settings"](#android-13-allow-restricted-settings)
 - [Ad blocking (optional)](#ad-blocking-optional)
 - [With a computer (Mac, Windows, Linux)](#with-a-computer)
+- [Horizon as the screensaver](#horizon-as-the-screensaver)
 - [Updating](#updating) · [Moving to another streamer](#moving-to-another-streamer) · [Removing Horizon](#removing-horizon)
 - [For AI agents](#for-ai-agents)
 - [בעברית](#התקנה-בעברית)
@@ -81,9 +82,15 @@ powershell -ExecutionPolicy Bypass -File horizon-install.ps1 install
 ```
 Turn Network debugging off again when you are done.
 
+## Horizon as the screensaver
+
+With the remote only: Android **Settings › Device Preferences › Screen saver › Screen saver › Horizon landscapes**. "When to start" sets the idle time; "Start now" shows it at once. If your streamer still shows Google Backdrop (Ambient mode), this is where you switch. To go back, choose the original screensaver on the same screen.
+
+Horizon's own settings (Horizon › Settings): photos or videos, category, clock, **nature sound** on/off, its volume (does not change the TV volume), "Mute during other playback", "Only videos with nature sound", and an offline pack for streamers with a weak connection. A video app that is playing keeps the screensaver away; that is up to the app, as on every Android TV.
+
 ## Updating
 
-Horizon › Settings › **Updates and transfer** › Check for updates. Horizon downloads the new version from this repository's releases, checks its SHA-256 and that it is signed with the same key, and then Android asks you to confirm. Your layout, wallpapers, remote mappings and settings stay. A daily check is on by default and can be turned off on the same screen. Horizon never installs anything on its own.
+Horizon › Settings › **Updates and transfer** › Check for updates › Download and install. Works from Horizon 1.3.0 on, with developer options and network debugging off. Horizon downloads the new version from this repository's releases, checks its SHA-256 and that it is signed with the same key, and then Android asks you to confirm. Your layout, wallpapers, remote mappings and settings stay. A daily check is on by default and can be turned off on the same screen. Horizon never installs anything on its own.
 
 ## Moving to another streamer
 
@@ -129,8 +136,11 @@ Rules for an agent installing Horizon for a user:
 ### חסימת פרסומות (רשות)
 Horizon מציג את מצב ה־DNS אבל לא משנה אותו. AdGuard DNS חוסם כתובות של פרסומות ומעקב לכל הסטרימר, אבל לא את הפרסומות בתוך YouTube (לזה יש SmartTube). בסטרימר בלי מסך Private DNS (כמו GO710FR) ההפעלה היא פקודה אחת ממחשב: `horizon-install.sh dns-on`, והביטול `dns-off`. אפשר גם בנתב, או לוותר.
 
+### Horizon כשומר המסך
+עם השלט בלבד: הגדרות Android › העדפות מכשיר › שומר מסך › שומר מסך › **נופי Horizon**. "מתי להתחיל" קובע את זמן ההמתנה, ו"התחל עכשיו" מציג מיד. אם עדיין מוגדר Google Backdrop, זה המקום להחליף. לחזרה בוחרים את שומר המסך המקורי באותו מסך. בהגדרות Horizon: תמונות או סרטונים, שעון, **צלילי טבע** (הפעלה וכיבוי), עוצמה נפרדת (לא משנה את עוצמת הטלוויזיה), השתקה אוטומטית בזמן ניגון אחר, ו"רק סרטונים עם צלילי טבע".
+
 ### עדכון
-Horizon › הגדרות › **עדכונים והעברה** › בדיקת עדכונים. העדכון נבדק (סכום ביקורת ומפתח חתימה) ומותקן רק אחרי אישור שלכם. ההגדרות נשמרות.
+Horizon › הגדרות › **עדכונים והעברה** › בדיקת עדכונים › הורדה והתקנה. עובד מ־Horizon 1.3.0 ואילך, גם כשמצב המפתחים וניפוי הבאגים ברשת כבויים. העדכון נבדק (סכום ביקורת ומפתח חתימה) ומותקן רק אחרי אישור שלכם. ההגדרות נשמרות.
 
 ### העברה לסטרימר אחר
 שני הסטרימרים באותה רשת: בישן **שליחת ההגדרות שלי** (מוצג קוד בן 4 ספרות), בחדש **קבלת הגדרות**, בוחרים, מקלידים את הקוד ומאשרים.

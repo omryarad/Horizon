@@ -1,6 +1,21 @@
 # Changelog
 
-All notable changes to Horizon. Versions follow `major.minor.patch`; the Android `versionCode` is `major*100 + minor*10 + patch`.
+All notable changes to Horizon (with a Hebrew summary from 1.3.2). The Android `versionCode` only ever increases (1.3.2 = 150); 1.3.1 and 1.4.0 were local test builds and were never published.
+
+## 1.3.2 — 2026-12 (beta)
+**A calm screensaver, and updates switched on.**
+- Screensaver videos reviewed one by one (picture and sound): clips with logos, captions, titles, music, narration, drone noise or wind on the microphone are gone or play silently. Some clips keep soft nature sound (water, waves, birds), loudness-balanced between clips, fading in over two seconds and out at the end.
+- Screensaver sound: on/off, its own volume (0–100, does not change the TV volume), and automatic silence while anything else is playing (music, a video app); it fades back in when that stops. "Only videos with nature sound" option.
+- Tested as the system screensaver (instead of Google Backdrop), not only inside Horizon.
+- Steadier screensaver: one video decoder, the next item prepared ahead, a still image under every video (no black screens), local files first, works offline from the cache or an offline pack, recovers from stalled playback.
+- Settings backup: save to a file or USB, restore from a file, a link or another streamer; a copy of the previous settings is kept so you can switch back.
+- Updates are live: this is the first release published on GitHub, so Horizon 1.3.0 and later can update themselves from Settings › Updates and transfer.
+
+<div dir="rtl">
+
+**שומר מסך רגוע, והעדכונים פועלים.** כל סרטוני שומר המסך נבדקו אחד אחד (תמונה וצליל): סרטונים עם לוגואים, כתוביות, כותרות, מוזיקה, קריינות, רעש רחפן או רוח במיקרופון הוסרו או מתנגנים בלי קול. בחלק מהסרטונים נשארו צלילי טבע עדינים (מים, גלים, ציפורים), עם איזון עוצמה בין הסרטונים, כניסה הדרגתית של שתי שניות ויציאה הדרגתית. לצליל יש הפעלה וכיבוי, עוצמה נפרדת (בלי לשנות את עוצמת הטלוויזיה) והשתקה אוטומטית כשמשהו אחר מתנגן. Horizon יכול לשמש כשומר המסך של המערכת. שומר מסך יציב יותר: מפענח וידאו אחד, תמונה מתחת לכל סרטון (בלי מסך שחור), עבודה גם בלי אינטרנט. גיבוי הגדרות לקובץ או ל־USB ושחזור מקובץ, מקישור או מסטרימר אחר. זו הגרסה הראשונה שפורסמה ב־GitHub, ולכן Horizon 1.3.0 ואילך יכול להתעדכן מתוך הגדרות › עדכונים והעברה.
+
+</div>
 
 ## 1.3.0 — 2026-12 (beta)
 **Install, update and move without a computer.**
